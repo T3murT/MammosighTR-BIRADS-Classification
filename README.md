@@ -41,7 +41,7 @@ Vaka düzeyi değerler `mammosight_case_level_evaluation.ipynb` ile yeniden hesa
 | ConvNeXt-Small (4-Yön) | **74,71** [71,1–78,0] | **87,50** | 84,18 | **0,927** |
 | Hibrit Topluluk (ConvNeXt-Small + YOLO11m, 4-Yön) | 74,54 [70,9–77,9] | 87,05 | 83,65 | 0,926 |
 
-- **Topluluk ile taban:** doğruluk farkı +6,87 puan (McNemar χ² = 17,98, b = 65, $c=24$, Holm düzeltmeli p = 0,0001); AUC farkı +0,042 (%95 GA 0,029–0,057).
+- **Topluluk ile taban:** doğruluk farkı +6,87 puan (McNemar χ² = 17,98, b = 65, c = 24, Holm düzeltmeli p = 0,0001); AUC farkı +0,042 (%95 GA 0,029–0,057).
 - **Topluluk ile ConvNeXt-Small:** topluluk tek başına ConvNeXt-Small'dan daha iyi değildir (doğruluk farkı −0,17 puan, p = 1,00; duyarlılık farkı −0,45 puan, p = 1,00). İkinci omurga hesaplama maliyetini artırmış, ölçülebilir bir kazanç sağlamamıştır.
 - **Topluluk ile YOLOv8m:** duyarlılık +5,36 puan (Holm düzeltmeli p = 0,024); doğruluk farkı anlamlı değildir (+2,18 puan, p = 0,166).
 - **Olasılık kalitesi:** topluluğun vaka olasılıkları iyi kalibre değildir (beklenen kalibrasyon hatası 0,244; Brier 0,461) ve risk tahmini olarak okunmamalıdır.
@@ -75,7 +75,7 @@ Bu çalışmadaki füzyon kuralı, ortalama havuzlamaya göre doğruluğu anlaml
 | **Testte %85 özgüllükte duyarlılık (%)** | 58,93 | 76,23 | 80,69 | 76,00 | **84,26** | 84,04 |
 | **BI-RADS 4-5 ROC-AUC** | 0,804 | 0,884 | 0,902 | 0,880 | **0,922** | 0,920 |
 | **BI-RADS 1-2 ROC-AUC** | 0,769 | 0,839 | 0,847 | 0,846 | **0,877** | **0,877** |
-| **BI-RADS 0 ROC-AUC** | 0,681 | 0,741 | 0,752 | 0,670 | 0,807 | **0,809** |
+| **BI-RADS 0 ROC-AUC** | 0,680 | 0,741 | 0,752 | 0,670 | 0,807 | **0,809** |
 | **ROC-AUC (Makro Ortalama)** | 0,751 | 0,821 | 0,834 | 0,799 | **0,869** | **0,869** |
 | **BI-RADS 4-5 F1-Skoru** | 0,6418 | 0,7648 | 0,7878 | 0,7676 | **0,8111** | 0,8031 |
 | **BI-RADS 1-2 F1-Skoru** | 0,6827 | 0,7413 | 0,7580 | 0,7584 | 0,7582 | **0,7734** |
